@@ -1,1 +1,1 @@
-Welcome to the markdown_recipes wiki!
+![logo](https://raw.githubusercontent.com/jliyanage/markdown_recipes/main/logo_01.jpeg)
