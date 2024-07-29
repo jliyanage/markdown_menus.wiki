@@ -33,4 +33,4 @@ Jams - Fig, Grape, Shiraz
 
 ### Drinks
 
->Balzac, French Earl Grey
+>Balzac, Melbourne Breakfast
