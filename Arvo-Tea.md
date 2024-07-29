@@ -1,4 +1,4 @@
-# Picnic
+# Menu
 
 ## Salads
 
