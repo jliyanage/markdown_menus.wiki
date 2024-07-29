@@ -3,9 +3,8 @@
 ## Salads
 
 ### Pasta Salad (v)
-> Farfalle, Spinach, Cherry Tomatoes, Red Peppers, Avocado, Red Onion, Kalamata Olives, Feta
-
->_Dressing: Olive Oil, Lemon Juice, Red Wine Vinegar, Mustard, Parsley, Garlic, Oregano, Basil_
+> Farfalle, Spinach, Cherry Tomatoes, Red Peppers, Avocado, Red Onion, Kalamata Olives, Feta  
+_Dressing: Olive Oil, Lemon Juice, Red Wine Vinegar, Mustard, Parsley, Garlic, Oregano, Basil_
 
 ### Waldorf Salad (v)
 > Red Apples, Red Grapes, Celery, Walnuts, Mayo, Greek Yogurt, Lemon Juice, Salt, Pepper
